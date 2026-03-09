@@ -1,0 +1,9 @@
+[package]
+name = "server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+shared = { path = "../shared" }
+bevy_ecs = { version = "0.15", default-features = false }
+rand = "0.8"
